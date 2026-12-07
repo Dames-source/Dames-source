@@ -1,197 +1,141 @@
-\<!-- ========================================= -->
 
-\<!--           YEABSIRA'S PROFILE              -->
+<div align="center">
 
-\<!-- ========================================= -->
+# 👋 Hi, I'm Yeabsira Mitiku Terega
 
-\<div align="center">
+### 💻 Intermediate Developer | Web Developer | Tech Enthusiast
 
-\<img src="[https://github.com/Dames-source.png](https://github.com/Dames-source.png)" width="150" height="150" style="border-radius: 50%;" alt="Yeabsira's GitHub profile picture"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Experiences;Turning+Ideas+Into+Reality;Learning+Something+New+Every+Day;Welcome+To+My+GitHub+Profile!" alt="Typing SVG" />
 
-# YEABSIRA MITIKU TEREGA
+<p>
+  <a href="https://github.com/Dames-source">
+    <img src="https://img.shields.io/badge/GitHub-Dames--source-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Developer-Intermediate-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Always_Learning-16A34A?style=for-the-badge" />
+</p>
 
-### SOFTWARE DEVELOPER · WEB TECHNOLOGY ENTHUSIAST
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=4F46E5&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences;Developing+Modern+Web+Applications;Turning+Ideas+Into+Technology;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=22\&duration=2800\&pause=900\&color=4F46E5\&center=true\&vCenter=true\&width=650\&lines=Building+Digital+Experiences;Developing+Modern+Web+Applications;Turning+Ideas+Into+Technology;Always+Learning.+Always+Building)." alt="Animated introduction"/>
-
-\<p>
-&#x20; \<a href="[https://github.com/Dames-source](https://github.com/Dames-source)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Full--Stack_Development-4F46E5?style=flat-square](https://img.shields.io/badge/Focus-Full--Stack_Development-4F46E5?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Mindset-Continuous_Learning-0891B2?style=flat-square](https://img.shields.io/badge/Mindset-Continuous_Learning-0891B2?style=flat-square)" />
-\</p>
-
-**I create, experiment, learn, and build things for the web.**
-
-\</div>
+</div>
 
 ---
 
-## 01 — ABOUT ME
+## 🚀 About Me
 
-\<table> \<tr> \<td width="60%" valign="top">
+Hello! I'm **Yeabsira Mitiku Terega**, a developer passionate about technology, programming, and creating modern digital experiences.
 
-### Hello, I'm Yeabsira 👋
+I enjoy building websites, exploring new technologies, and turning creative ideas into practical solutions.
 
-I'm a developer interested in building modern digital products and meaningful web experiences.
-
-I enjoy exploring technologies, solving problems, and transforming ideas into functional applications.
-
-My goal is to grow into a skilled full-stack software developer and build products that make a difference.
-
-- 🚀 Exploring full-stack development
-- 💻 Interested in modern web technologies
-- 🎨 Passionate about clean UI and UX
-- 🧠 Focused on continuous improvement
-- 🤝 Open to collaboration and new ideas
-
-\</td>
-\<td width="40%" valign="middle">
-
-\<div align="center">
-
-### MY DEVELOPER MINDSET
-
-**Creativity**
-
-Turning ideas into experiences.
-
-**Consistency**
-
-Improving every day.
-
-**Curiosity**
-
-Learning beyond the basics.
-
-**Innovation**
-
-Building better solutions.
-
-\</div>
-
-\</td>
-\</tr>
-\</table>
+- 💻 Interested in Full-Stack Web Development
+- 🌱 Continuously improving my programming skills
+- 🚀 Building modern and responsive applications
+- 🎯 Focused on writing clean and maintainable code
+- 🤝 Interested in collaboration and open-source projects
+- ⚡ Always ready to learn something new
 
 ---
 
-## 02 — TECHNOLOGY STACK
+## 🛠️ Technologies & Tools
 
-### Frontend
+### Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind](https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+</p>
 
 ### Backend & Database
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,postgres,prisma,redis](https://skillicons.dev/icons?i=nodejs,postgres,prisma,redis)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+</p>
 
-### Development Tools
+### Tools & Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,npm](https://skillicons.dev/icons?i=git,github,vscode,npm)" />
-\</p>
-
----
-
-## 03 — SELECTED PROJECTS
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🚀 HumanizerAI Pro
-
-An AI-powered text humanization platform concept.
-
-**Focus areas**
-
-- Modern web interface
-- User authentication
-- Subscription management
-- Text processing
-
-**Stack:** Next.js · TypeScript · PostgreSQL
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🌐 Personal Portfolio
-
-A personal website to showcase my skills, projects, and development journey.
-
-**Focus areas**
-
-- Responsive design
-- Interactive components
-- Modern animations
-- Personal branding
-
-**Stack:** HTML · CSS · JavaScript
-
-\</td>
-\</tr>
-\</table>
-
-\<div align="center">
-
-\<a href="[https://github.com/Dames-source?tab=repositories](https://github.com/Dames-source?tab=repositories)">
-&#x20; \<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-4F46E5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-4F46E5?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
-\</div>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
 
 ---
 
-## 04 — GITHUB ANALYTICS
+## 📂 Featured Projects
 
-\<div align="center">
+Here are some projects I'm working on and planning to showcase.
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Dames-source&show_icons=true&hide_border=true&bg_color=ffffff&title_color=4F46E5&icon_color=4F46E5&text_color=334155](https://github-readme-stats.vercel.app/api?username=Dames-source\&show_icons=true\&hide_border=true\&bg_color=ffffff\&title_color=4F46E5\&icon_color=4F46E5\&text_color=334155)" />
+| Project | Description | Technology |
+|---|---|---|
+| HumanizerAI Pro | AI-powered text humanization platform | Next.js, TypeScript |
+| Developer Portfolio | Personal portfolio website | HTML, CSS, JavaScript |
+| More Projects | Coming soon | 🚀 |
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Dames-source&layout=compact&hide_border=true&bg_color=ffffff&title_color=4F46E5&text_color=334155](https://github-readme-stats.vercel.app/api/top-langs/?username=Dames-source\&layout=compact\&hide_border=true\&bg_color=ffffff\&title_color=4F46E5\&text_color=334155)" />
+Explore my repositories:
 
-\<br/>\<br/>
-
-\<img width="90%" src="[https://streak-stats.demolab.com?user=Dames-source&theme=default&hide_border=true&background=FFFFFF&ring=4F46E5&fire=F97316&currStreakLabel=4F46E5](https://streak-stats.demolab.com?user=Dames-source\&theme=default\&hide_border=true\&background=FFFFFF\&ring=4F46E5\&fire=F97316\&currStreakLabel=4F46E5)" />
-
-\</div>
-
----
-
-## 05 — CONTRIBUTION ACTIVITY
-
-\<div align="center">
-
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Dames-source&bg_color=ffffff&color=4F46E5&line=4F46E5&point=0891B2&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Dames-source\&bg_color=ffffff\&color=4F46E5\&line=4F46E5\&point=0891B2\&area=true\&hide_border=true)" />
-
-\</div>
+👉 [View All My Projects](https://github.com/Dames-source?tab=repositories)
 
 ---
 
-## 06 — LET'S CONNECT
+## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-### Have an idea? Let's build something amazing.
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Dames-source&show_icons=true&theme=default&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=334155&bg_color=FFFFFF" />
 
-\<a href="[https://github.com/Dames-source](https://github.com/Dames-source)">
-\<img src="[https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge\&logo=github)" />
-\</a>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dames-source&layout=compact&theme=default&hide_border=true&title_color=2563EB&text_color=334155&bg_color=FFFFFF" />
 
-\<!-- Add your LinkedIn and professional email here when ready -->
+<br/>
 
-\<br/>\<br/>
+<img width="90%" src="https://streak-stats.demolab.com?user=Dames-source&theme=default&hide_border=true&ring=2563EB&fire=F97316&currStreakLabel=2563EB&background=FFFFFF" />
 
-\<img src="[https://komarev.com/ghpvc/?username=Dames-source&label=PROFILE+VISITORS&color=4F46E5&style=flat-square](https://komarev.com/ghpvc/?username=Dames-source\&label=PROFILE+VISITORS\&color=4F46E5\&style=flat-square)" />
+</div>
 
-### "Great software starts with curiosity and grows through consistency."
+---
 
-**THANK YOU FOR VISITING MY PROFILE.**
+## 🏆 GitHub Achievements
 
-\</div>
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Dames-source&theme=flat&no-frame=true&margin-w=10&column=6" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dames-source&bg_color=ffffff&color=2563eb&line=2563eb&point=16a34a&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Dames-source">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<!-- Add your LinkedIn, email, or other social links here when ready -->
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Great things are built one line of code at a time."
+
+Thanks for visiting my profile! ⭐
+
+<img src="https://komarev.com/ghpvc/?username=Dames-source&label=Profile%20Views&color=2563EB&style=flat" />
+
+</div>
